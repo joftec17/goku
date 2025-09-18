@@ -1,0 +1,103 @@
+body {
+    background-color: #0688a8;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+  button{
+    width: 400px;
+    background-color: aqua;
+    color: rgb(0, 0, 0);
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    
+  }
+
+
+button:hover{
+
+  background-color: rgb(20, 112, 197);
+  color: rgb(255, 255, 255);
+  transform: translateY(-1px);
+}
+
+button:active{
+  transform: translateY(0);
+}
+
+
+div{
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+
+}
+  input[type=text],
+  input[type=number]{
+    width: 1200px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 14px 20px;
+    margin: 8px 0;
+    border:rgb(0, 0, 0);
+    border-radius: 4px;
+    
+  }
+
+   p{
+    width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-sizing: border-box;
+ }
+    
+  
+option {
+  color:rgb(255, 254, 254);
+}
+select {
+    width: 100%;
+    background-color: rgb(153, 201, 223);
+    color: rgb(0, 0, 0);
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+fieldset{
+  size: 50px;
+  border-radius: 8px;
+  box-sizing: border-box;
+
+}
+
+.Valor-por-persona{
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--color-naranja);
+
+
+}
